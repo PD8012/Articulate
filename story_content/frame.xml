@@ -1608,10 +1608,10 @@
   </nav_data>
   <resource_data description="&lt;p align='left'&gt;&lt;font face='Lato' style='font-size: 11px;' size='11' color='#BABBBA'&gt;Here are some useful links and documents:&lt;/font&gt;&lt;/p&gt;">
     <resources>
-      <resource url="story_content/external_files/VUSN_Audio_Track.mp3" image="story_content/5rymFgkzLaA.png" title="VUSN Audio Track" />
-      <resource url="story_content/external_files/VUSN_SlideNotes_Glossary.pdf" image="story_content/5u1CXOq9Phd.png" title="VUSN Glossary" />
-      <resource url="story_content/external_files/VUSN_Lesson_Transcript.pdf" image="story_content/62oGx77GMou.png" title="VUSN Lesson Transcript" />
-      <resource url="story_content/external_files/VUSN Slide Notes.pdf" image="story_content/6jltXFBN14n.png" title="VUSN Slide Notes" />
+      <resource url="story_content/external_files/VUSN_Audio_Track.mp3" image="story_content/5z4UR5FiNVf.png" title="VUSN Audio Track" />
+      <resource url="story_content/external_files/VUSN_SlideNotes_Glossary.pdf" image="story_content/5ZNjEFDz0bF.png" title="VUSN Glossary" />
+      <resource url="story_content/external_files/VUSN_Lesson_Transcript.pdf" image="story_content/5bDxD7ZJkkk.png" title="VUSN Lesson Transcript" />
+      <resource url="story_content/external_files/VUSN Slide Notes.pdf" image="story_content/6U4jpFHbzNh.png" title="VUSN Slide Notes" />
     </resources>
   </resource_data>
   <transcript_data />
